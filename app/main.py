@@ -10,7 +10,7 @@ async def lifespan(app: FastAPI):
     yield
 
 app = FastAPI(
-    title="Vakeel Contracts API",
+    title="ClauseWise API",
     description="AI-Powered Contract Analysis using Gemini",
     version="1.0.0",
     lifespan=lifespan
@@ -22,7 +22,7 @@ app.include_router(analysis_router)
 @app.get("/")
 async def root():
     return {
-        "app": "Vakeel Contracts API",
+        "app": "ClauseWise API",
         "version": "1.0.0",
         "endpoints": {
             "POST /contracts/upload": "Upload a PDF or TXT contract for analysis",

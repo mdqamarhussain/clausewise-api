@@ -11,7 +11,7 @@ Upload a contract, let AI analyze it, and receive a structured summary, key clau
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Google-Gemini-4285F4?logo=google&logoColor=white)
 
-[About](#-what-is-clausewise) • [How It Works](#-how-it-works) • [Demo](#-demo) • [Quick Start](#-quick-start) • [API](#-api-reference) • [Roadmap](#-roadmap)
+[About](#-what-is-clausewise) • [How It Works](#-how-it-works) • [Demo](#-demo) • [Quick Start](#-quick-start) • [API](#-api-reference)
 
 </div>
 
@@ -37,14 +37,7 @@ Upload a **PDF** or **TXT** contract and ClauseWise will:
 
 ## 🚀 How It Works
 
-```mermaid
-flowchart LR
-    A[Upload PDF / TXT] --> B[Extract Text]
-    B --> C[(MongoDB)]
-    C --> D[Gemini Analysis]
-    D --> E[Summary, Clauses, Risks]
-    E --> F[Structured JSON Response]
-```
+![How ClauseWise works: upload, extract text, store in MongoDB, analyze with Gemini, return JSON](docs/images/how-it-works.svg)
 
 ---
 
@@ -280,7 +273,7 @@ ClauseWise/
 
 **Md Qamar Hussain**
 
-[GitHub](https://github.com/mdqamarhussain) • [LinkedIn]([https://linkedin.com/in/md-qamar-hussain](https://www.linkedin.com/in/md-qamar-hussain-1427b2243/))
+[GitHub](https://github.com/mdqamarhussain) • [LinkedIn](https://www.linkedin.com/in/md-qamar-hussain-1427b2243/)
 
 ---
 
